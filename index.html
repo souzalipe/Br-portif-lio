@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BR Desenvolvimento — Inteligência Aplicada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <img src="assets/images/slide1_img0.png" alt="BR Desenvolvimento" class="nav__logo-img" />
+      </a>
+      <ul class="nav__links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#rh">RH</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#contato" class="nav__cta">Fale Conosco</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+    </div>
+    <div class="hero__inner container">
+      <div class="hero__content">
+        <span class="badge badge--light reveal">Consultoria &amp; Automação</span>
+        <h1 class="hero__title reveal">
+          Inteligência<br />
+          <em>Aplicada</em> ao<br />
+          seu negócio
+        </h1>
+        <p class="hero__desc reveal">
+          Ajudamos empresas a ganhar velocidade sem perder qualidade.
+          Mapear, otimizar e automatizar — esse é o nosso ciclo.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#servicos" class="btn btn--primary">Conheça as soluções</a>
+          <a href="#sobre" class="btn btn--ghost">Como trabalhamos</a>
+        </div>
+      </div>
+      <div class="hero__visual reveal">
+        <div class="hero__flow">
+          <div class="flow-node flow-node--active">
+            <div class="flow-node__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+            </div>
+            <span>Mapeamento</span>
+          </div>
+          <div class="flow-line"></div>
+          <div class="flow-node">
+            <div class="flow-node__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <span>Otimização</span>
+          </div>
+          <div class="flow-line"></div>
+          <div class="flow-node">
+            <div class="flow-node__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18"/><path d="M9 7h6M9 11h6"/></svg>
+            </div>
+            <span>Automação</span>
+          </div>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <strong class="stat__num" data-target="85">0</strong><span>%</span>
+            <p>Redução de tarefas manuais</p>
+          </div>
+          <div class="stat">
+            <strong class="stat__num" data-target="3">0</strong><span>x</span>
+            <p>Mais velocidade operacional</p>
+          </div>
+          <div class="stat">
+            <strong class="stat__num" data-target="100">0</strong><span>%</span>
+            <p>Implementações bem-sucedidas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#sobre" class="hero__scroll">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre__inner">
+        <div class="sobre__left reveal">
+          <span class="badge">Nossa missão</span>
+          <h2 class="section-title">Modernizamos empresas com tecnologia que funciona</h2>
+          <p>
+            Não somos apenas uma empresa de tecnologia — somos parceiros estratégicos que entendem
+            os processos do seu negócio antes de automatizá-los. Cada projeto começa com escuta ativa
+            e termina com resultados mensuráveis.
+          </p>
+          <p>
+            Nossa abordagem combina a robustez do RPA com a inteligência dos agentes de IA,
+            criando sistemas que se adaptam ao mundo real — não ao mundo ideal do manual técnico.
+          </p>
+          <a href="#contato" class="btn btn--primary" style="margin-top:1.5rem;">Falar com um especialista</a>
+        </div>
+        <div class="sobre__right reveal">
+          <div class="cycle">
+            <div class="cycle__ring"></div>
+            <div class="cycle__center">
+              <img src="assets/images/slide1_img0.png" alt="BR Desenvolvimento" />
+            </div>
+            <div class="cycle__step cycle__step--1">
+              <div class="cycle__dot"></div>
+              <div class="cycle__label">
+                <strong>Mapear</strong>
+                <span>Entender o fluxo atual</span>
+              </div>
+            </div>
+            <div class="cycle__step cycle__step--2">
+              <div class="cycle__dot"></div>
+              <div class="cycle__label">
+                <strong>Otimizar</strong>
+                <span>Eliminar gargalos</span>
+              </div>
+            </div>
+            <div class="cycle__step cycle__step--3">
+              <div class="cycle__dot"></div>
+              <div class="cycle__label">
+                <strong>Automatizar</strong>
+                <span>Escalar com segurança</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="servicos__bg">
+      <div class="servicos__shape"></div>
+    </div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge--dark">Soluções</span>
+        <h2 class="section-title section-title--light">O que entregamos</h2>
+        <p class="section-sub">
+          Duas tecnologias complementares, uma solução completa para o seu processo.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card reveal">
+          <div class="card__accent card__accent--blue"></div>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8h10M7 11h7"/></svg>
+          </div>
+          <h3>Automação com RPA</h3>
+          <p>
+            Robôs de software que imitam ações humanas — clicar em telas, copiar dados,
+            preencher planilhas. Implementação rápida, sem alterar sistemas legados.
+          </p>
+          <ul class="card__list">
+            <li>Funciona em qualquer sistema</li>
+            <li>Sem modificação no código existente</li>
+            <li>ROI em semanas, não meses</li>
+          </ul>
+        </div>
+
+        <div class="card card--featured reveal">
+          <div class="card__accent card__accent--green"></div>
+          <div class="card__badge">Mais procurado</div>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5V12l3 2-1.5 2.5L13 15v2h-2v-2l-2.5 1.5L7 14l3-2V9.5A4 4 0 0 1 8 6a4 4 0 0 1 4-4z"/><path d="M12 14v8"/></svg>
+          </div>
+          <h3>Agentes de IA com Python</h3>
+          <p>
+            Programas inteligentes que leem documentos, entendem contextos variados
+            e executam tarefas complexas — análise de texto, previsão de problemas,
+            tomada de decisão.
+          </p>
+          <ul class="card__list">
+            <li>Interpretação de linguagem natural</li>
+            <li>Análise preditiva de dados</li>
+            <li>Integração via API com qualquer sistema</li>
+          </ul>
+        </div>
+
+        <div class="card reveal">
+          <div class="card__accent card__accent--teal"></div>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          <h3>Sinergia RPA + IA</h3>
+          <p>
+            RPA cuida da parte mecânica. IA decide o que fazer nos casos complicados.
+            Python conecta tudo de forma integrada, rápida e segura. Uma automação
+            que não para na primeira dificuldade.
+          </p>
+          <ul class="card__list">
+            <li>Adaptável ao dia a dia real</li>
+            <li>Supervisão inteligente de processos</li>
+            <li>Escalável sem retrabalho</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SINERGIA (diagrama) -->
+  <section class="sinergia" id="sinergia">
+    <div class="container">
+      <div class="sinergia__inner">
+        <div class="sinergia__text reveal">
+          <span class="badge">Como funciona</span>
+          <h2 class="section-title">Dois mundos, uma operação</h2>
+          <p>
+            Imagine um processo de onboarding: o RPA preenche os formulários e cria
+            os acessos automaticamente. Quando aparece um documento com informações
+            ambíguas — o agente de IA interpreta, decide e orienta o RPA. Nenhum
+            humano precisou intervir.
+          </p>
+          <blockquote class="sinergia__quote">
+            "Automação que não para na primeira dificuldade, adaptando-se ao dia a dia real de um escritório."
+          </blockquote>
+        </div>
+        <div class="sinergia__diagram reveal">
+          <div class="diagram">
+            <div class="diagram__node diagram__node--rpa">
+              <div class="diagram__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <strong>RPA</strong>
+              <span>Executa</span>
+            </div>
+            <div class="diagram__arrows">
+              <div class="diagram__arrow diagram__arrow--up">
+                <svg viewBox="0 0 60 20" fill="none"><path d="M5 10 Q30 2 55 10" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/><polygon points="55,6 60,10 55,14" fill="currentColor"/></svg>
+                <span>instrução</span>
+              </div>
+              <div class="diagram__arrow diagram__arrow--down">
+                <svg viewBox="0 0 60 20" fill="none"><path d="M55 10 Q30 18 5 10" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/><polygon points="5,6 0,10 5,14" fill="currentColor"/></svg>
+                <span>resultado</span>
+              </div>
+            </div>
+            <div class="diagram__node diagram__node--ia">
+              <div class="diagram__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5V12l3 2-1.5 2.5L13 15v2h-2v-2l-2.5 1.5L7 14l3-2V9.5A4 4 0 0 1 8 6a4 4 0 0 1 4-4z"/></svg>
+              </div>
+              <strong>IA</strong>
+              <span>Decide</span>
+            </div>
+          </div>
+          <div class="diagram__python">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            <span>Python como ponte</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RH APPLICATIONS -->
+  <section class="rh" id="rh">
+    <div class="rh__bg"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge--dark">Aplicações em RH</span>
+        <h2 class="section-title section-title--light">Transformando a gestão de pessoas</h2>
+        <p class="section-sub">
+          Do recrutamento à retenção — automatizamos cada etapa do ciclo do colaborador.
+        </p>
+      </div>
+
+      <div class="rh-grid">
+        <div class="rh-card reveal" data-delay="0">
+          <div class="rh-card__num">01</div>
+          <div class="rh-card__content">
+            <h4>Recrutamento &amp; Seleção</h4>
+            <p>IA triagem currículos e prevê adequação do candidato. RPA agenda entrevistas e envia retornos automaticamente.</p>
+          </div>
+        </div>
+        <div class="rh-card reveal" data-delay="100">
+          <div class="rh-card__num">02</div>
+          <div class="rh-card__content">
+            <h4>Onboarding de Funcionários</h4>
+            <p>Cadastro em múltiplos sistemas, criação de e-mails, solicitação de equipamentos e envio de contratos — sem intervenção manual.</p>
+          </div>
+        </div>
+        <div class="rh-card reveal" data-delay="200">
+          <div class="rh-card__num">03</div>
+          <div class="rh-card__content">
+            <h4>Departamento Pessoal</h4>
+            <p>Folha de pagamento, férias, benefícios e conformidade trabalhista processados com precisão e rastreabilidade total.</p>
+          </div>
+        </div>
+        <div class="rh-card reveal" data-delay="300">
+          <div class="rh-card__num">04</div>
+          <div class="rh-card__content">
+            <h4>Análise &amp; Retenção</h4>
+            <p>Agentes de IA cruzam dados de produtividade e feedback para prever riscos de absenteísmo e turnover antes que aconteçam.</p>
+          </div>
+        </div>
+        <div class="rh-card reveal" data-delay="400">
+          <div class="rh-card__num">05</div>
+          <div class="rh-card__content">
+            <h4>Atendimento ao Colaborador</h4>
+            <p>Chatbots de IA respondem dúvidas sobre políticas, benefícios e RH 24 horas por dia, 7 dias por semana.</p>
+          </div>
+        </div>
+        <div class="rh-card rh-card--highlight reveal" data-delay="500">
+          <div class="rh-card__num">+</div>
+          <div class="rh-card__content">
+            <h4>RH Estratégico</h4>
+            <p>Com a burocracia automatizada, seu time de RH foca no que realmente importa: pessoas, cultura e desenvolvimento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge">Por que a BR Desenvolvimento</span>
+        <h2 class="section-title">Resultado mensurável desde o primeiro mês</h2>
+      </div>
+      <div class="diff-grid">
+        <div class="diff-item reveal">
+          <div class="diff-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h4>Eficiência Imediata</h4>
+          <p>Processos acelerados e erros manuais eliminados desde as primeiras semanas de operação.</p>
+        </div>
+        <div class="diff-item reveal">
+          <div class="diff-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h4>Experiência do Colaborador</h4>
+          <p>Processos internos mais fluidos criam uma percepção de empresa moderna e organizada.</p>
+        </div>
+        <div class="diff-item reveal">
+          <div class="diff-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h4>Segurança &amp; Conformidade</h4>
+          <p>Implementação auditável, rastreável e alinhada às normas trabalhistas e de proteção de dados.</p>
+        </div>
+        <div class="diff-item reveal">
+          <div class="diff-item__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h4>ROI Comprovado</h4>
+          <p>Comece pequeno, escale com confiança. Modelo flexível com retorno sobre investimento claro e mensurável.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTATO -->
+  <section class="contato" id="contato">
+    <div class="contato__bg">
+      <div class="contato__orb"></div>
+    </div>
+    <div class="container">
+      <div class="contato__inner reveal">
+        <span class="badge badge--light">Pronto para começar?</span>
+        <h2 class="contato__title">
+          Automação que não para<br />na primeira dificuldade.
+        </h2>
+        <p class="contato__sub">
+          Entre em contato e descubra como podemos mapear, otimizar e automatizar
+          os processos da sua empresa — de forma acessível, segura e personalizada.
+        </p>
+        <div class="contato__form-wrap">
+          <form class="contato__form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+              </div>
+              <div class="form-group">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Nome da empresa" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">E-mail corporativo</label>
+                <input type="email" id="email" name="email" placeholder="voce@empresa.com" required />
+              </div>
+              <div class="form-group">
+                <label for="area">Área de interesse</label>
+                <select id="area" name="area">
+                  <option value="">Selecione...</option>
+                  <option value="rpa">Automação com RPA</option>
+                  <option value="ia">Agentes de IA</option>
+                  <option value="rpa-ia">Sinergia RPA + IA</option>
+                  <option value="rh">Aplicações em RH</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Como podemos ajudar?</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva brevemente o processo ou desafio que deseja automatizar..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Enviar mensagem
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <img src="assets/images/slide1_img0.png" alt="BR Desenvolvimento" class="footer__logo" />
+          <p>Inteligência Aplicada ao seu negócio.<br />Modernizando empresas com tecnologia que funciona.</p>
+        </div>
+        <div class="footer__links">
+          <h5>Navegação</h5>
+          <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#rh">Aplicações em RH</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h5>Soluções</h5>
+          <ul>
+            <li><a href="#servicos">Automação com RPA</a></li>
+            <li><a href="#servicos">Agentes de IA com Python</a></li>
+            <li><a href="#sinergia">Sinergia RPA + IA</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 BR Desenvolvimento. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
